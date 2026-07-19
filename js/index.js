@@ -26,7 +26,7 @@ if (localStorage.getItem("userContact") == null) {
   contacts = JSON.parse(localStorage.getItem("userContact"));
   displayAll();
 }
-
+// Validate Input
 function validateInput(element) {
   var regex = {
     userName: /^[A-Za-z ]{3,50}$/,
