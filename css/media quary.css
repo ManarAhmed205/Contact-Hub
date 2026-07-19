@@ -1,0 +1,5 @@
+@media (max-width: 770px) {
+  nav .right span {
+    display: none !important;
+  }
+}

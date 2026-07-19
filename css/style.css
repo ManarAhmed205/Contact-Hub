@@ -1,0 +1,183 @@
+/* General Style */
+*,
+::after,
+::before {
+  box-sizing: border-box;
+}
+img {
+  width: 100%;
+}
+a {
+  text-decoration: none;
+}
+ul {
+  list-style: none;
+}
+button {
+  cursor: pointer;
+}
+@font-face {
+  font-family: "inter";
+  src: url(../fonts/Inter-VariableFont_opsz\,wght.ttf);
+}
+body {
+  font-family: "inter";
+}
+/* navbar style */
+nav {
+  background: linear-gradient(
+    to right,
+    rgba(253, 253, 254, 0.9),
+    rgba(249, 250, 254, 0.9)
+  );
+}
+.navbar-brand span.d-flex {
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(135deg, #7828fc, #5737f7);
+}
+.navbar-brand h1 .text {
+  color: #7f22fe;
+}
+.navbar-brand p {
+  font-size: 12px;
+}
+nav .right .btn {
+  transition: 0.3s;
+  background: linear-gradient(to right, #7f24fe, #5139f7);
+}
+nav .right .btn:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px #d2b5fb;
+}
+nav .right span {
+  width: 40px;
+  height: 40px;
+}
+nav .right span.d-flex:hover {
+  background-color: rgb(237, 236, 236);
+}
+nav .right .wraper {
+  width: 40px;
+  height: 40px;
+}
+/* hero section */
+section {
+  background: linear-gradient(to right, #f8fafc, #f7f9fc);
+}
+section .container .row1 .col-lg-4 .justify-content-start {
+  border: 2px solid rgb(228, 227, 227);
+}
+section .container .col-lg-4 .span1 {
+  width: 50px;
+  height: 50px;
+  background-color: #2070ff;
+  box-shadow: 0 2px 20px #b8d0fb;
+}
+
+section .container .row1 .bg-white:hover {
+  box-shadow: 0 2px 20px rgb(220, 219, 219);
+}
+section .container .row1 .col-lg-4 .span-1 {
+  box-shadow: 0 2px 20px #f8d68d;
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(135deg, #ffb000, #ff7200);
+}
+section .container .row1 .col-lg-4 .span-2 {
+  background: linear-gradient(135deg, #fd1b4f, #e90019);
+  box-shadow: 0 2px 20px #f5a4b7;
+  width: 50px;
+  height: 50px;
+}
+.col-lg-8 .form-control:focus {
+  border: 1px solid rgb(140, 139, 139);
+  box-shadow: 0 0 5px #7f24fe !important;
+}
+.row-2 .contact {
+  width: 80px;
+  height: 80px;
+  background-color: #edecec !important;
+}
+.row-3 .card-header span {
+  width: 40px;
+  height: 40px;
+}
+/* Modal */
+.modal-body .mb-3 {
+  width: 100px;
+  height: 100px;
+  background: linear-gradient(135deg, #4293ff, #1f6bfd);
+}
+.modal-body .form-control:focus,
+.modal-body .form-select:focus {
+  border-color: #7828fc;
+  box-shadow: 0 0 0 4px #d4baf7;
+}
+.modal-body .form-check-input:focus {
+  box-shadow: none;
+}
+.modal-body .btn-primary {
+  background: linear-gradient(to right, #7e23fe, #5339f7);
+  border: none;
+}
+/* contact card */
+.card .span-1 {
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(135deg, #fe1d5a, #e80074);
+}
+.card .span-2 {
+  width: 30px;
+  height: 30px;
+  background-color: #dbeafe;
+}
+.card .p1 {
+  font-size: 14px;
+}
+.card .span-3 {
+  width: 30px;
+  height: 30px;
+  background-color: #ede9fe;
+}
+.card .span-4 {
+  width: 30px;
+  height: 30px;
+  background-color: #d0fae5;
+}
+.card .span-5 {
+  width: 25px;
+  height: 25px;
+  border: 2px solid white;
+  background-color: #ffb900;
+  transform: translate(50%, -50%);
+}
+.card .span-6 {
+  width: 25px;
+  height: 25px;
+  border: 2px solid white;
+  transform: translate(50%, 50%);
+  background-color: #ff2056;
+}
+.card-footer i {
+  cursor: pointer;
+}
+.card-footer .span-4:hover {
+  background-color: #a7f7cf;
+}
+.card-footer .span-3:hover {
+  background-color: #b6a8f4;
+}
+.card-footer i.fa-star:hover {
+  color: orange !important;
+  
+}
+.card-footer i.fa-heart:hover {
+  color: red !important;
+}
+.card-footer i.fa-pen:hover {
+  color: blue !important;
+}
+.card-footer i.fa-trash:hover {
+  color: red !important;
+}
